@@ -1,0 +1,16 @@
+# Build artifacts
+bin/
+*.exe
+*.o
+
+# Visual Studio / Windows
+.vs/
+*.sln
+*.vcxproj
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.swp
+*~
